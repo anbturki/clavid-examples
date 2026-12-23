@@ -5,7 +5,7 @@
     "": {
       "name": "clavid-examples",
       "dependencies": {
-        "clavid-engine": "github:anbturki/clavid-engine#72b00dfafe3839b9901fb4f1d969b3073288bdd0",
+        "clavid-engine": "^0.1.0",
       },
     },
   },
@@ -14,7 +14,7 @@
 
     "@thednp/dommatrix": ["@thednp/dommatrix@3.1.7", "", {}, "sha512-T9Q9+y6p546o5k6vUG+XgSjhKqlm3wPd9OxtS+HhvorJTes0Gev7Bm3jduE/TxoMJGtpXo7o7j7FVUW2MF+v6g=="],
 
-    "clavid-engine": ["clavid-engine@github:anbturki/clavid-engine#72b00df", { "dependencies": { "@react-native/normalize-colors": "0.87.1", "playwright-core": "1.63.0", "react": "19.2.3", "react-dom": "19.2.3", "svg-path-commander": "2.4.3", "zod": "^4.6.5" }, "bin": { "clavid-engine": "src/cli.ts" } }, "anbturki-clavid-engine-72b00df", "sha512-XYbxmeya2zeBjxMOYif9B+7E+lVp6HnxN+gMWVNEBqMecHBDF8gKbbcdlY8yEOINWA0E2RSDpQEKsOAPcgW/3g=="],
+    "clavid-engine": ["clavid-engine@0.1.0", "", { "dependencies": { "@react-native/normalize-colors": "0.87.1", "playwright-core": "1.63.0", "react": "19.2.3", "react-dom": "19.2.3", "svg-path-commander": "2.4.3", "zod": "^4.6.5" }, "bin": { "clavid-engine": "src/cli.ts" } }, "sha512-sBb7QrsvMJXS+ZKKvDfjh0kvlnf1eUKHXSb2CZv04QeA1bY85nxzbJ/5+N5jsd0XKj0BvMznmSC2RU/CRB0TSA=="],
 
     "playwright-core": ["playwright-core@1.63.0", "", { "bin": { "playwright-core": "cli.js" } }, "sha512-rYCsBF/M5HjUch52bbtVONEFjv6Xu8sm8h72dNlR5bzIE1fvC/bxgspzkjSfU+MweEMmPM8KJebG6nnyxo5mCg=="],
 

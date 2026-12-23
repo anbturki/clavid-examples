@@ -1,10 +1,10 @@
 {
   "name": "clavid-examples",
   "version": "0.1.0",
-  "private": true,
-  "license": "Apache-2.0",
   "description": "Example videos for Clavid Engine, each one a JSON file you can edit and render.",
+  "license": "Apache-2.0",
+  "private": true,
   "dependencies": {
-    "clavid-engine": "github:anbturki/clavid-engine#72b00dfafe3839b9901fb4f1d969b3073288bdd0"
+    "clavid-engine": "^0.1.0"
   }
 }
