@@ -1,6 +1,6 @@
 # Clavid Examples
 
-Example videos for [Clavid Engine](https://github.com/anbturki/clavid-engine). Each one is a single JSON file: open it, change a word or a colour, and render it again.
+Example videos for [Clavid Engine](https://github.com/anbturki/clavid-engine). Each one is a single JSON file: open it, change a word or a colour, and render it again. You can also open them in [Clavid Editor](https://github.com/anbturki/clavid-editor) and change them by hand.
 
 | | | |
 |---|---|---|
